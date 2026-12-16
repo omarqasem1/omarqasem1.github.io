@@ -102,7 +102,7 @@
   .news-item{background:var(--card);border-radius:12px;padding:1.1rem 1.5rem;display:flex;flex-wrap:wrap;gap:.5rem 1.25rem;align-items:baseline}
   .news-item p{margin:0;flex:1 1 420px;min-width:0}
   .tag{flex:0 0 auto;min-width:6.5rem;text-align:center;padding:.2rem .7rem;border-radius:999px;font-size:.8rem;font-weight:600;background:#e3eaf7;color:var(--link)}
-  .tag-award,.tag-recognition{background:#fdecc8;color:#7a4a00}
+  .tag-award,.tag-recognition,.tag-grant{background:#fdecc8;color:#7a4a00}
   .tag-appointment,.tag-milestone{background:#dff3ea;color:#1d5c3f}
   .news-year h2{margin-bottom:1rem}
   /* Teaching */
@@ -170,7 +170,7 @@
   [data-theme="dark"] .card{box-shadow:none;border:1px solid var(--line)}
   [data-theme="dark"] .pub,[data-theme="dark"] .news-item,[data-theme="dark"] .chips li{border:1px solid var(--line)}
   [data-theme="dark"] .year,[data-theme="dark"] .tag{background:#1e2d4d;color:#a9c4ff}
-  [data-theme="dark"] .tag-award,[data-theme="dark"] .tag-recognition,[data-theme="dark"] .badge-award{background:#3a2c0e;color:#f7cf7a}
+  [data-theme="dark"] .tag-award,[data-theme="dark"] .tag-recognition,[data-theme="dark"] .tag-grant,[data-theme="dark"] .badge-award{background:#3a2c0e;color:#f7cf7a}
   [data-theme="dark"] .tag-appointment,[data-theme="dark"] .tag-milestone,[data-theme="dark"] .badge-status{background:#12352a;color:#8fe0bb}
   [data-theme="dark"] .contact{border:1px solid var(--line)}
   [data-theme="dark"] footer{color:var(--muted)}
